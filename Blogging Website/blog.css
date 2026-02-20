@@ -1,0 +1,449 @@
+/* ================= RESET ================= */
+
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+            
+
+/* ================= BODY ================= */
+
+body {
+  height: 100vh;
+  font-family: 'Poppins', sans-serif;
+  background-size: cover;
+}
+
+
+/* ================= HEADER ================= */
+
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 60px;
+  background-color: rgb(185, 194, 194);
+  padding: 0 20px;
+
+}
+
+
+/* Logo */
+
+.img {
+  width: 260px;
+  height: 55px;
+  background: url("blog logo.png") no-repeat center/cover;
+  transition: 0.4s ease;
+}
+
+.img:hover {
+  transform: scale(1.1);
+}
+
+
+/* ================= SEARCH ================= */
+
+.search {
+  display: flex;
+  align-items: center;
+}
+
+.search input {
+  width: 400px;
+  height: 40px;
+  border: none;
+  padding: 0 10px;
+  border-radius: 5px 0 0 5px;
+}
+
+.search input:focus {
+  outline: none;
+  border: 2px solid #1D4ED8;
+}
+
+.search i {
+  width: 40px;
+  height: 40px;
+  background: #2563EB;
+  color: #fff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 0 5px 5px 0;
+  cursor: pointer;
+}
+
+.search i:hover {
+  background: #1D4ED8;
+}
+
+
+/* ================= NAVIGATION ================= */
+
+.nav {
+  display: flex;
+  gap: 25px;
+  align-items: center;
+}
+
+/* All links at once (no repeat) */
+
+.nav a {
+  text-decoration: none;
+  font-size: 18px;
+  color: #1F2A44;
+  font-weight: 500;
+  height: 25px;
+}
+
+.nav a:hover {
+  color: #2563EB;
+  border-bottom: 2px solid  #2563EB;
+}
+
+
+/* ================= HERO SECTION ================= */
+
+.main1 {
+  width: 100%;
+  height: 350px;
+  background: #F4F8FF;
+  display: flex;
+  align-items: center;
+ padding-left: 60px;
+}
+
+
+/* Text Area */
+
+.mainContent {
+width: 500px;
+letter-spacing: 1px;
+
+
+}
+
+
+/* Main Heading */
+
+.h1 {
+  margin-bottom: 10px;
+position: relative;
+bottom: 30px;
+left: 40px;
+font-size: 40px;
+}
+
+.h1Part2 {
+  color: #1D4ED8;
+}
+
+
+/* Sub Heading */
+
+.h2 {
+  margin-bottom: 20px;
+  color: #333;
+  font-size: 18px;
+  position: relative;
+bottom: 25px;
+left: 40px;
+}
+
+
+/* Button */
+
+.start {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  width: 170px;
+  height: 50px;
+  background: #2563EB;
+  color: #fff;
+  text-decoration: none;
+  font-weight: 600;
+  border-radius: 20px;
+  transition: 0.4s;
+  position: relative;
+  left: 40px;
+}
+
+.start:hover {
+  transform: scale(1.1);
+  background: #1D4ED8;
+}
+
+
+/* Image Area */
+
+.img1 {
+ position: relative;
+ bottom: 10px;
+ right: 20px;
+  width: 640px;
+  height: 350px;
+  margin-left: auto;
+background-size: cover;
+  background: url("Hero_image-removebg-preview.png");
+  background-size: cover;
+}
+/* ========== MOBILE RESPONSIVE ========== */
+
+@media (max-width: 768px) {
+
+  /* Header */
+  .header {
+    flex-direction: column;
+    height: auto;
+    padding: 10px;
+    gap: 10px;
+  }
+
+  /* Logo */
+  .img {
+    width: 200px;
+    height: 45px;
+  }
+
+  /* Search Bar */
+  .search {
+    width: 100%;
+    justify-content: center;
+  }
+
+  .search input {
+    width: 80%;
+  }
+
+  /* Navigation */
+  .nav {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+  }
+
+  .nav a {
+    font-size: 16px;
+  }
+
+  /* Hero Section */
+  .main1 {
+    flex-direction: column;
+    height: auto;
+    padding: 20px;
+    text-align: center;
+  }
+
+  .mainContent {
+    width: 100%;
+  }
+
+  .h1 {
+    font-size: 26px;
+    left: 0;
+    bottom: 0;
+  }
+
+  .h2 {
+    font-size: 16px;
+    left: 0;
+    bottom: 0;
+  }
+
+  .start {
+    left: 0;
+    margin-top: 15px;
+  }
+
+  /* Hero Image */
+  .img1 {
+    width: 100%;
+    height: 220px;
+    margin: 20px 0 0 0;
+    right: 0;
+    bottom: 0;
+    background-position: center;
+  }
+
+  /* Feature Section */
+  .mainH3 {
+    margin: 20px 0 10px 0;
+    text-align: center;
+  }
+
+  .feature {
+    width: 90%;
+    left: 5%;
+  }
+
+}
+
+
+
+/* ================= FEATURE SECTION ================= */
+
+.mainH3 {
+  margin: 20px 0 10px 40px;
+  font-size: 22px;
+  letter-spacing: 1px;
+}
+
+.feature {
+  width: 75%;
+  position: relative;
+  left: 18.8%;
+  bottom: 16px;
+  border-bottom: 2px solid gray;
+}
+
+/* Main Section */
+.about-section {
+  max-width: 1200px;
+  margin: 40px auto;
+  background: #eaf2ff;
+  border-radius: 15px;
+  padding: 40px;
+  box-shadow: 0 0 20px rgba(0,0,0,0.1);
+}
+
+/* Hero */
+.hero {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+
+.hero-text {
+  flex: 1;
+}
+
+.hero-text h1 {
+  font-size: 42px;
+  color: #2563eb;
+}
+
+
+.hero-text h2 {
+  margin: 10px 0;
+  color: #111;
+}
+
+.hero-text samp{
+  font-weight: 600;
+}
+.hero-text p {
+  color: #555;
+  line-height: 1.6;
+}
+
+.hero-text samp{
+  color: #1D4ED8;
+  font-weight: 6  00;
+}
+
+
+.hero-img {
+  flex: 1;
+  text-align: center;
+}
+
+.hero-img img {
+  max-width: 100%;
+  height: auto;
+}
+
+
+/* Info Section */
+.info {
+  margin: 60px 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fit,minmax(280px,1fr));
+  gap: 100px;
+}
+
+.box {
+  background: #f8fbff;
+  padding: 40px;
+  border-radius: 12px;
+  text-align: center;
+}
+
+.mission-img{
+  background-image: url(mission\ img.png);
+  height: 140px;
+  width: 150px;
+  background-size: cover;
+position: relative;
+left: 120px;
+bottom: 10px;
+}
+
+.box h2 {
+  font-size: 22px;
+  color: #2563eb;
+  position: relative;
+  bottom: 30px;
+}
+
+.box h3 {
+  margin: 10px 0;
+   position: relative;
+  bottom: 30px;
+}
+
+.box p {
+  color: #555;
+  line-height: 1.6;
+  
+}
+
+
+/* CTA */
+.cta {
+  text-align: center;
+   background: #f8fbff;
+  padding: 40px;
+  border-radius: 15px;
+}
+
+.cta h2 {
+  margin-bottom: 10px;
+}
+
+.cta p {
+  color: #555;
+  margin-bottom: 20px;
+}
+
+.cta a {
+  padding: 12px 30px;
+  border: none;
+  background: #2563eb;
+  color: white;
+  font-size: 16px;
+  border-radius: 8px;
+  cursor: pointer;
+  text-decoration: none;
+}
+
+.cta a:hover {
+  background: #1e4ed8;
+}
+
+
+/* Mobile Responsive */
+@media(max-width:768px){
+
+  .hero{
+    flex-direction: column;
+    text-align: center;
+  }
+
+}
